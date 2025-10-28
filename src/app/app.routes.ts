@@ -8,7 +8,7 @@ export const routes: Routes = [
     children: [
       {
         path: '',
-        title: 'Home | Meu Portfólio',
+        title: 'Vinicius | Portfólio',
         loadComponent: () =>
           import('./features/home/home.component').then((m) => m.HomeComponent),
       },

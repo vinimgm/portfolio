@@ -1,15 +1,38 @@
-$link-color: #746764;
-
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 6px 24px; 
+  padding: 0px 15px; 
 
   h3 {
-    margin: 0;
-    font-weight: bold;
-    font-size: 12px;
+    padding: 2px;
+    font-weight: 700;
+    font-size: 15px;
   }
 
 }
+
+.btn-theme-toggle {
+  width: 36px;              
+  height: 36px;
+  border-radius: 50%;       
+  background-color: var(--accent-color);  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--text-color);            
+  &:hover {
+    background-color: var(--text-color); 
+    color: var(--accent-color); 
+    transform: scale(1.05); 
+  }
+
+  .icon {
+    font-size: 20px;
+    line-height: 1;
+  }
+}
+

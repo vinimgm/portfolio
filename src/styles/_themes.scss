@@ -1,0 +1,20 @@
+:root {
+  --primary-color: #96031a;
+  --secondary-color: #fbfffe;
+  --tertiary-color: #6d676e;
+  --quaternary-color: #96031a;
+
+  --bg-color: var(--secondary-color);
+  --text-color: var(--tertiary-color);
+  --accent-color: var(--primary-color);
+  --highlight-color: var(--quaternary-color);
+
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body[data-theme="dark"] {
+  --primary-color: #81D0BD;
+  --secondary-color: #121212;
+  --tertiary-color: #EAEAEA;
+  --quaternary-color: #69D2B4;
+}
